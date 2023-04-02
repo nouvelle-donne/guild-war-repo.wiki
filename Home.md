@@ -17,7 +17,7 @@
 
 <br>
 
-### [Die treudoofen Hunde](https://github.com/nouvelle-donne/guild-war-repo/blob/main/Die%20treudoofen%20Hunde/Banner.jpg) <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/Die%20treudoofen%20Hunde/Banner.jpg" align="left" height="45" width="45" >
+### [Die treudoofen Hunde](https://github.com/nouvelle-donne/guild-war-repo/blob/main/Die%20treudoofen%20Hunde) <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/Die%20treudoofen%20Hunde/Banner.jpg" align="left" height="45" width="45" >
 
 <br>
 
