@@ -5,7 +5,7 @@
 
 ***
 
-## BRONZE LEAGUE  <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Bronze.jpg" align="left" height="45" width="45" /> &nbsp;&nbsp; <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Bronze.jpg" align="center" height="45" width="45" /> 
+## BRONZE LEAGUE  <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Bronze.jpg" align="left" height="45" width="45" /> &nbsp; <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Bronze.jpg" align="center" height="45" width="45" /> 
 ***
 
 
@@ -91,5 +91,18 @@
 <br>
 
 ### [chillaxed](https://github.com/nouvelle-donne/guild-war-repo/tree/main/chillaxed) <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/chillaxed/banner.jpg" align="left" height="45" width="45" >
+
+<br>
+
+***
+
+## SILVER LEAGUE  <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Silver.jpg" align="left" height="45" width="45" /> &nbsp; <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Silver.jpg" align="center" height="45" width="45" /> 
+***
+
+### [Joint Security Area](https://github.com/nouvelle-donne/guild-war-repo/blob/main/Silver%20League/Joint%20Security%20Area) <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/Silver%20League/Joint%20Security%20Area/banner.jpg" align="left" height="45" width="45" >
+
+<br>
+
+### [LOCALHOST](https://github.com/nouvelle-donne/guild-war-repo/blob/main/Silver%20League/LOCALHOST) <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/Silver%20League/LOCALHOST/banner.jpg" align="left" height="45" width="45" >
 
 <br>
