@@ -7,7 +7,7 @@
 
 ![3X Guild Banner](https://github.com/nouvelle-donne/guild-war-repo/blob/main/3X%20Guild/banner.jpg)
 
-[3X Guild](https://github.com/nouvelle-donne/guild-war-repo/tree/main/3X%20Guild)
+### [3X Guild](https://github.com/nouvelle-donne/guild-war-repo/tree/main/3X%20Guild)
 
 
 ***
