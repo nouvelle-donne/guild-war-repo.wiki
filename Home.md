@@ -3,6 +3,10 @@
 
 <br>
 
+# [IMPORTANT ---> READ ME](https://github.com/nouvelle-donne/guild-war-repo/blob/main/README.md)
+
+<br>
+
 ***
 
 ## BRONZE LEAGUE  <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Bronze.jpg" align="left" height="45" width="45" /> &nbsp; <img src="https://github.com/nouvelle-donne/guild-war-repo/blob/main/0ASSETS/Bronze.jpg" align="center" height="45" width="45" /> 
