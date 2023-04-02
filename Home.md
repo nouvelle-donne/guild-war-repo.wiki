@@ -9,6 +9,17 @@
 
 ### [3X Guild](https://github.com/nouvelle-donne/guild-war-repo/tree/main/3X%20Guild)
 
+***
+
+![Adventurer Banner](https://github.com/nouvelle-donne/guild-war-repo/blob/main/Adventurer/banner.jpg)
+
+### [Adventurer](https://github.com/nouvelle-donne/guild-war-repo/tree/main/Adventurer)
 
 ***
+
+![Die treudoofen Hunde Banner](https://github.com/nouvelle-donne/guild-war-repo/blob/main/Die%20treudoofen%20Hunde/Banner.jpg)
+
+### [Die treudoofen Hunde](https://github.com/nouvelle-donne/guild-war-repo/tree/main/Die%20treudoofen%20Hunde)
+
+
 
